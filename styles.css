@@ -398,26 +398,29 @@ button {
 }
 
 .logo-mark {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #1C1C24 0%, #0F0F14 100%);
-  border: 1px solid var(--border-gold);
-  color: var(--gold-primary);
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 700;
-  box-shadow: 0 0 18px var(--gold-glow-subtle);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.55), 0 0 18px var(--gold-glow-subtle);
   transition: all var(--transition-smooth);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logo-mark-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
 }
 
 .brand-logo:hover .logo-mark {
-  transform: rotate(5deg) scale(1.05);
-  border-color: var(--gold-light);
-  box-shadow: 0 0 24px var(--gold-glow);
+  transform: translateY(-1px) scale(1.06);
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.7), 0 0 26px var(--gold-glow);
 }
 
 .logo-text {

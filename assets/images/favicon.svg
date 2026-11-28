@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="bgObsidian" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1D1B24"/>
+      <stop offset="65%" stop-color="#0C0B10"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <linearGradient id="goldPrimary" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF3D1"/>
+      <stop offset="30%" stop-color="#E6C465"/>
+      <stop offset="55%" stop-color="#D4AF37"/>
+      <stop offset="80%" stop-color="#9E7B18"/>
+      <stop offset="100%" stop-color="#F5DF98"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="25" y1="20" x2="95" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6DC" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8A6910" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="goldGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#D4AF37" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Luxury Medallion Base -->
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#bgObsidian)"/>
+  <rect x="4.75" y="4.75" width="110.5" height="110.5" rx="27.25" stroke="url(#goldPrimary)" stroke-width="2.2"/>
+  <rect x="10" y="10" width="100" height="100" rx="22" stroke="url(#goldSoft)" stroke-width="0.9" stroke-dasharray="3 2"/>
+
+  <!-- Crown Star Emblem at Top -->
+  <path d="M60 14L62.2 19.8L68 22L62.2 24.2L60 30L57.8 24.2L52 22L57.8 19.8L60 14Z" fill="url(#goldPrimary)"/>
+  <circle cx="46" cy="22" r="1.4" fill="#F4E2A6" opacity="0.8"/>
+  <circle cx="74" cy="22" r="1.4" fill="#F4E2A6" opacity="0.8"/>
+
+  <!-- Flowing Silk Hair Wave & Couture Crest Curve -->
+  <path d="M24 78C20 56 31 35 52 31C37 38 30 55 34 74C36 84 44 92 56 95C40 96 27 89 24 78Z" fill="url(#goldSoft)" opacity="0.45"/>
+  <path d="M96 44C100 66 89 87 68 91C83 84 90 67 86 48C84 38 76 30 64 27C80 26 93 33 96 44Z" fill="url(#goldSoft)" opacity="0.45"/>
+
+  <!-- Intertwined Couture Serif Monogram 'H' & 'O' -->
+  <g filter="url(#goldGlow)">
+    <!-- Stylized Serif H -->
+    <path d="M31 39H42V41.2H39.2V58.5H57.8V41.2H55V39H66V41.2H63.2V81.8H66V84H55V81.8H57.8V62.2H39.2V81.8H42V84H31V81.8H33.8V41.2H31V39Z" fill="url(#goldPrimary)"/>
+    <!-- Interlocking Couture O -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M72 38C84.7 38 94 48.1 94 61.5C94 74.9 84.7 85 72 85C59.3 85 50 74.9 50 61.5C50 48.1 59.3 38 72 38ZM72 41.8C62.5 41.8 55.8 50.1 55.8 61.5C55.8 72.9 62.5 81.2 72 81.2C81.5 81.2 88.2 72.9 88.2 61.5C88.2 50.1 81.5 41.8 72 41.8Z" fill="url(#goldPrimary)"/>
+  </g>
+
+  <!-- Bottom Diamond Accent -->
+  <path d="M60 97L62.5 101L60 105L57.5 101L60 97Z" fill="url(#goldPrimary)" opacity="0.9"/>
+</svg>
